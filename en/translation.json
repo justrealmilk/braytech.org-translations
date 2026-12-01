@@ -1283,12 +1283,25 @@
         "AnySale": "Any Sale",
         "AnyShader": "Any Shader",
         "Multiple": "Multiple",
-        "Uncollected": "Uncollected"
+        "Uncollected": "Uncollected",
+        "Wishlist": "Wishlist"
       },
       "Conditions": "Conditions",
       "Configure": "Configure Push Notifications",
       "Event": "Event",
       "Frequency": "Frequency",
+      "AddToHomeScreen": "On iPhone and iPad, Safari only offers push notifications to sites added to the Home Screen. Tap Share, then Add to Home Screen, and open Braytech from there.",
+      "Errors": {
+        "NoDeviceToken": "Your device hasn't provided a push notification token yet. Please try again in a moment.",
+        "NoPushManager": "Your browser doesn't support push notifications.",
+        "NotAllowed": "Your browser blocked the push notification subscription. Check your browser's site settings.",
+        "PushServiceUnavailable": "Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "Health": {
+        "Failing": "Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
+        "LastDelivered": "Last delivered {{date}}",
+        "Repair": "Repair"
+      },
       "Incompatible": "Your browser doesn't support push notifications yet.",
       "NoServiceWorker": "A service worker hasn't been installed yet. Try reloading Braytech.",
       "PermissionDenied": "You've denied permission to send notifications. You'll need to manually enable or reset them before we can continue. Check your browser and device settings.",
