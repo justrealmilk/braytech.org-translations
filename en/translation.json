@@ -213,6 +213,7 @@
     "Dresstiny": "Authenticate with Bungie.net to create and manage your Dresstiny fits!",
     "SubscriptionFeature": "This is a subscription feature. Some features are made possible only with subscriber support. [Learn more](/settings/subscriptions)",
     "Error": {
+      "StateMismatch": "This sign-in wasn't started from this browser, so it was ignored. Select Login with Bungie.net to try again.",
       "NoAuth": {
         "Description": "Some features of Braytech require your written permission to activate, generally to protect your privacy.\n\nTo use this feature, please tell Bungie that you approve. No personal information is shared by doing so—only an authentication code with which you may interact with more API endpoints.",
         "Name": "Authentication Required"
@@ -749,6 +750,7 @@
       "Action": "Become a Supporter"
     },
     "Polls": "Polls",
+    "PollsError": "Polls couldn't be loaded at this time.",
     "PollsChannel": "Join the conversation on [Discord](https://discord.bray.tech) and vote on how Braytech can improve.",
     "Updates": "Updates",
     "Blog": {
@@ -1297,6 +1299,10 @@
         "NoPushManager": "Your browser doesn't support push notifications.",
         "NotAllowed": "Your browser blocked the push notification subscription. Check your browser's site settings.",
         "PushServiceUnavailable": "Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "History": {
+        "Empty": "Nothing has been delivered to this device in the last 30 days.",
+        "Name": "History"
       },
       "Health": {
         "Failing": "Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
