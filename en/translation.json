@@ -1283,6 +1283,7 @@
         "AnySale": "Any Sale",
         "AnyShader": "Any Shader",
         "Multiple": "Multiple",
+        "Required": "Choose items from the wishlist, or Uncollected, to start receiving these.",
         "Uncollected": "Uncollected",
         "Wishlist": "Wishlist"
       },
