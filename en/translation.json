@@ -1037,6 +1037,7 @@
       },
       "Banned": {
         "Botting": "Player was observed employing mechanisms to avoid inactivity detection countermeasures (botting).",
+        "Chargeback": "Player reversed a payment to Braytech through a chargeback.",
         "Dickhead": "Dickhead.",
         "Hacking": "Player was observed using external tools to manipulate the rules of engagement (hacking).",
         "Teabagging": "Player was observed engaging in behaviours that are not conducive of a friendly environment."
