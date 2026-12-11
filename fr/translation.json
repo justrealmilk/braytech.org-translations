@@ -1682,19 +1682,19 @@
         "Scored": "Score"
       },
       "Explainer": {
-      "Missing": "🦘 Ces triomphes sont définis dans le manifeste, mais l’API n’a fourni aucune information sur leur état pour ce compte. Il n’y a donc rien à afficher.",
-      "Redacted": "🦘 Bungie a censuré ces triomphes : leur nom, leur description et leur icône restent masqués jusqu’à leur révélation, généralement lors de la sortie de nouveaux contenus.",
-      "Invisible": "🦘 L’API attribue le marqueur Invisible à ces triomphes, que le jeu utilise pour les masquer.",
-      "InvisibleHidden": "🦘 Braytech les masque également, conformément à vos paramètres.",
-      "InvisibleShown": "🦘 Vous avez choisi de les afficher malgré tout, mais ils ne sont pas comptabilisés.",
-      "Unobtainable": "🦘 Braytech tient à jour une liste des triomphes qui ne peuvent plus être obtenus. Ceux-ci en font partie et vous ne les avez pas validés.",
-      "UnobtainableHidden": "🦘 Ils sont masqués conformément à vos paramètres.",
-      "UnobtainableShown": "🦘 Vous avez choisi de les afficher.",
-      "UserHidden": "🦘 Vous avez masqué ces triomphes dans les listes.",
-      "Obscured": "🦘 L’API attribue le marqueur Obscured à ces triomphes : le jeu les affiche comme des triomphes secrets jusqu’à ce que vous progressiez.",
-      "EntitlementUnowned": "🦘 L’API attribue le marqueur EntitlementUnowned à ces triomphes : ils nécessitent un contenu que ce compte ne possède pas.",
-      "RewardUnavailable": "🦘 L’API attribue le marqueur RewardUnavailable à ces triomphes : leur récompense ne peut plus être récupérée.",
-      "InvisibleRedeemed": "🦘 Ces triomphes ont été validés, mais l’API les considère toujours comme invisibles. Le jeu masque certains triomphes une fois qu’ils ont été obtenus."
+      "Missing": "Ces triomphes sont définis dans le manifeste, mais l’API n’a fourni aucune information sur leur état pour ce compte. Il n’y a donc rien à afficher.",
+      "Redacted": "Bungie a censuré ces triomphes : leur nom, leur description et leur icône restent masqués jusqu’à leur révélation, généralement lors de la sortie de nouveaux contenus.",
+      "Invisible": "L’API attribue le marqueur Invisible à ces triomphes, que le jeu utilise pour les masquer.",
+      "InvisibleHidden": "Braytech les masque également, conformément à vos paramètres.",
+      "InvisibleShown": "Vous avez choisi de les afficher malgré tout, mais ils ne sont pas comptabilisés.",
+      "Unobtainable": "Braytech tient à jour une liste des triomphes qui ne peuvent plus être obtenus. Ceux-ci en font partie et vous ne les avez pas validés.",
+      "UnobtainableHidden": "Ils sont masqués conformément à vos paramètres.",
+      "UnobtainableShown": "Vous avez choisi de les afficher.",
+      "UserHidden": "Vous avez masqué ces triomphes dans les listes.",
+      "Obscured": "L’API attribue le marqueur Obscured à ces triomphes : le jeu les affiche comme des triomphes secrets jusqu’à ce que vous progressiez.",
+      "EntitlementUnowned": "L’API attribue le marqueur EntitlementUnowned à ces triomphes : ils nécessitent un contenu que ce compte ne possède pas.",
+      "RewardUnavailable": "L’API attribue le marqueur RewardUnavailable à ces triomphes : leur récompense ne peut plus être récupérée.",
+      "InvisibleRedeemed": "Ces triomphes ont été validés, mais l’API les considère toujours comme invisibles. Le jeu masque certains triomphes une fois qu’ils ont été obtenus."
       }
     }
   },
