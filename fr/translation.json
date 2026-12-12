@@ -318,48 +318,48 @@
   },
   "Collections": {
     "Sources": {
-      "Name": "🦘 Sources",
+      "Name": "Source",
       "Family": {
-        "Eververse": "🦘 Eververse",
-        "Campaign": "🦘 Campaigns and exotics",
-        "Seasonal": "🦘 Seasonal",
-        "Crucible": "🦘 Crucible",
-        "Raids": "🦘 Raids",
-        "Events": "🦘 Events",
-        "Strikes": "🦘 Strikes and ops",
-        "Gambit": "🦘 Gambit",
-        "Dungeons": "🦘 Dungeons",
-        "Other": "🦘 Destinations and vendors",
-        "RealWorld": "🦘 Real world",
-        "Unknown": "🦘 No source"
+        "Eververse": "Eververse",
+        "Campaign": "Campagnes et exotiques",
+        "Seasonal": "Saisonnier",
+        "Crucible": "Epreuve",
+        "Raids": "Raids",
+        "Events": "Evénements",
+        "Strikes": "Assauts et opérations",
+        "Gambit": "Gambit",
+        "Dungeons": "Donjons",
+        "Other": "Destination et vendeurs",
+        "RealWorld": "Monde réel",
+        "Unknown": "Pas de source"
       },
       "Flag": {
-        "Vaulted": "🦘 From vaulted content",
-        "Multiple": "🦘 In multiple categories",
-        "NoSeason": "🦘 No season",
-        "Triumph": "🦘 Triumph rewards"
+        "Vaulted": "De contenu archivé",
+        "Multiple": "Dans plusieurs catégories",
+        "NoSeason": "Pas de saison",
+        "Triumph": "Récompense de triomphe"
       },
       "Explainer": {
-        "Eververse": "🦘 Sold by Tess Everis at Eververse for Silver or Bright Dust, or found in Bright Engrams.",
-        "Campaign": "🦘 Earned through campaigns, exotic quests, the Monument to Lost Lights, and legendary engrams.",
-        "Seasonal": "🦘 Rewards from season passes and deluxe editions.",
-        "Crucible": "🦘 Earned in the Crucible, Iron Banner, and Trials of Osiris.",
-        "Raids": "🦘 Dropped by raids.",
-        "Events": "🦘 Rewards from seasonal events such as the Dawning, Solstice, and Festival of the Lost.",
-        "Strikes": "🦘 Earned from strikes, Nightfalls, Lost Sectors, and Pinnacle Ops.",
-        "Gambit": "🦘 Earned in Gambit and Gambit Prime.",
-        "Dungeons": "🦘 Dropped by dungeons.",
-        "Other": "🦘 Destiny Item Manager knows where these come from, just not in one of the families above: destinations, vendors, seasonal activities, and the like.",
-        "RealWorld": "🦘 Braytech's own sources for things earned outside the game: charity fundraisers, the Bungie Store, Twitch drops, redemption codes, Bungie Rewards, community spotlights, and more.",
-        "Unknown": "🦘 The API has nothing useful to say: no source at all (most emotes), a placeholder source with no text, or a source no one has categorised yet.",
-        "Vaulted": "🦘 From a source Destiny Item Manager marks as having entered the Destiny Content Vault. Some of these items have since returned elsewhere.",
-        "Multiple": "🦘 Matches more than one source category. Each item is counted once, in the first family it matches.",
-        "NoSeason": "🦘 Braytech can't place these in a season from their watermark or source.",
-        "Triumph": "🦘 Unlocked by completing a triumph."
+        "Eververse": "Vendu par Tess Everis dans Eververse pour de l'Argentum ou de la poussière brillante, ou découvert dans des engrammes brillants",
+        "Campaign": "Gagné durant les campagnes, quêtes exotiques, le monument des lumières perdues, et les engrammes légendaires",
+        "Seasonal": "Recompense de pass saisonier et d'édition deluxe",
+        "Crucible": "Gagné dans l'Epreuve, la Bannière de Fer, et le Jugement d’Osiris",
+        "Raids": "Obtenu en raid.",
+        "Events": "Récompense d'évenements saisoniers comme l'Avènement, le Solstice et le Festival des âmes perdues",
+        "Strikes": "Gagné dans les Assauts, les Nuits Noires, les Secteurs Oubliés et les Opération de l'Avant Garde",
+        "Gambit": "Gagné dans le Gambit et le Gambit Prime",
+        "Dungeons": "Obtenu en donjons.",
+        "Other": "Destiny Item Manager connaît leur source d’obtention, mais celle-ci ne correspond à aucune des catégories précédentes : destinations, marchands, activités saisonnières, etc.",
+        "RealWorld": "Sources personnelles de Braytech pour les objets obtenues en dehors du jeu : campagnes de charité, le Bungie Store, drops Twitch, codes, Récompenses Bungie, et plus encore...",
+        "Unknown": "L'API n'a rien d'intéressant à dire : pas de source (surement une émote), une source générique sans description ou une source qui n’a pas encore été catégorisée.",
+        "Vaulted": "Depuis une source marquée comme appartenant au Coffre de Contenu de Destiny. Certains de ces objets s'ont revenus depuis.",
+        "Multiple": "Appartiens à plus d'une catégorie de sources. Chaque objet est compté une fois, dans la première famille qui lui correspond",
+        "NoSeason": "Braytech ne peut pas les placer dans une saison depuis leur description ou source.",
+        "Triumph": "Débloqué en complétant un triomphe"
       },
-      "NoMatch": "🦘 No collectibles match this source.",
-      "NoSourceHash": "🦘 No source",
-      "NoSourceString": "🦘 Source without text"
+      "NoMatch": "Aucun collectible ne correspond à cette source",
+      "NoSourceHash": "Pas de source",
+      "NoSourceString": "Source sans texte"
     },
     "AllAcquired": "Tout a été récupéré",
     "Badge": "Badge",
@@ -1653,48 +1653,48 @@
     "TrackedSync": "Synchronisez les triomphes suivis entre les appareils avec Voluspa.",
     "PinPresentationNodes": "Cliquez avec le bouton droit de la présentation pour l'épingler en haut de la liste.",
     "Visibility": {
-      "Name": "🦘 Visibility",
+      "Name": "Visibilité",
       "Showing": {
-        "Active": "🦘 Showing **active** triumphs.",
-        "Legacy": "🦘 Showing **legacy** triumphs."
+        "Active": "Montre les triomphes **actifs**",
+        "Legacy": "Montre les triomphes **du passé**"
       },
       "NoMatch": {
-        "Active": "🦘 No active triumphs match this filter.",
-        "Legacy": "🦘 No legacy triumphs match this filter."
+        "Active": "Aucun triomphe actif ne correspond à ce filtre",
+        "Legacy": "Aucun triomphe du passé ne correspond à ce filtre"
       },
-      "NoDefinition": "🦘 No definition in the manifest for: {{string}}",
+      "NoDefinition": "Aucune définition dans le manifeste pour : {{string}}",
       "Bucket": {
-        "Redeemed": "🦘 Redeemed",
-        "Unredeemed": "🦘 Unredeemed",
-        "Incomplete": "🦘 Incomplete",
-        "UserHidden": "🦘 Hidden by you",
-        "Unobtainable": "🦘 Unobtainable",
-        "Invisible": "🦘 Invisible",
-        "Redacted": "🦘 Redacted",
-        "Missing": "🦘 No component"
+        "Redeemed": "Réclamé",
+        "Unredeemed": "Non réclamé",
+        "Incomplete": "Incomplet",
+        "UserHidden": "Masqué par vous",
+        "Unobtainable": "Non obtensible",
+        "Invisible": "Invisible",
+        "Redacted": "Censuré",
+        "Missing": "Aucun"
       },
       "Flag": {
-        "Obscured": "🦘 Secret (obscured)",
-        "EntitlementUnowned": "🦘 Needs unowned content",
-        "RewardUnavailable": "🦘 Reward unavailable",
-        "InvisibleRedeemed": "🦘 Invisible but redeemed",
-        "CharacterScoped": "🦘 Character-scoped",
-        "Scored": "🦘 Worth score"
+        "Obscured": "Secret (masqué)",
+        "EntitlementUnowned": "Nécessite du contenu non possédé",
+        "RewardUnavailable": "Recompense indisponible",
+        "InvisibleRedeemed": "Invisible mais récupéré",
+        "CharacterScoped": "Spécifique au personnage",
+        "Scored": "Score"
       },
       "Explainer": {
-        "Missing": "🦘 The manifest defines these, but the API sent no record state for this account, so there is nothing to show.",
-        "Redacted": "🦘 Bungie has redacted the definition: no name, description or icon until it is revealed, usually with upcoming content.",
-        "Invisible": "🦘 The API sets the Invisible flag on these, which the game uses to hide them.",
-        "InvisibleHidden": "🦘 Braytech hides them too, per your settings.",
-        "InvisibleShown": "🦘 You have chosen to show them anyway, but they still aren't counted.",
-        "Unobtainable": "🦘 Braytech keeps a list of triumphs that can no longer be earned. These are on it and you haven't redeemed them.",
-        "UnobtainableHidden": "🦘 They are hidden, per your settings.",
-        "UnobtainableShown": "🦘 You have chosen to show them.",
-        "UserHidden": "🦘 You hid these from triumph lists.",
-        "Obscured": "🦘 The API sets the Obscured flag on these: the game shows them as secret triumphs until you make progress.",
-        "EntitlementUnowned": "🦘 The API sets the EntitlementUnowned flag on these: they need content this account doesn't own.",
-        "RewardUnavailable": "🦘 The API sets the RewardUnavailable flag on these: the reward can no longer be claimed.",
-        "InvisibleRedeemed": "🦘 Redeemed, but the API still marks them Invisible. The game hides some triumphs once you've earned them."
+      "Missing": "Ces triomphes sont définis dans le manifeste, mais l’API n’a fourni aucune information sur leur état pour ce compte. Il n’y a donc rien à afficher.",
+      "Redacted": "Bungie a censuré ces triomphes : leur nom, leur description et leur icône restent masqués jusqu’à leur révélation, généralement lors de la sortie de nouveaux contenus.",
+      "Invisible": "L’API attribue le marqueur Invisible à ces triomphes, que le jeu utilise pour les masquer.",
+      "InvisibleHidden": "Braytech les masque également, conformément à vos paramètres.",
+      "InvisibleShown": "Vous avez choisi de les afficher malgré tout, mais ils ne sont pas comptabilisés.",
+      "Unobtainable": "Braytech tient à jour une liste des triomphes qui ne peuvent plus être obtenus. Ceux-ci en font partie et vous ne les avez pas validés.",
+      "UnobtainableHidden": "Ils sont masqués conformément à vos paramètres.",
+      "UnobtainableShown": "Vous avez choisi de les afficher.",
+      "UserHidden": "Vous avez masqué ces triomphes dans les listes.",
+      "Obscured": "L’API attribue le marqueur Obscured à ces triomphes : le jeu les affiche comme des triomphes secrets jusqu’à ce que vous progressiez.",
+      "EntitlementUnowned": "L’API attribue le marqueur EntitlementUnowned à ces triomphes : ils nécessitent un contenu que ce compte ne possède pas.",
+      "RewardUnavailable": "L’API attribue le marqueur RewardUnavailable à ces triomphes : leur récompense ne peut plus être récupérée.",
+      "InvisibleRedeemed": "Ces triomphes ont été validés, mais l’API les considère toujours comme invisibles. Le jeu masque certains triomphes une fois qu’ils ont été obtenus."
       }
     }
   },
@@ -1721,9 +1721,9 @@
       "UnknownError": "Erreur inconnue"
     },
     "Eververse": {
-      "PrimaryBrightDustSales": "🦘 Primary Bright Dust Sales",
-      "OtherBrightDustSales": "🦘 Other Bright Dust Sales",
-      "EverythingElse": "🦘 Everything Else"
+      "PrimaryBrightDustSales": "Ventes en Poussière Brillante Principales",
+      "OtherBrightDustSales": "Autres Ventes en Poussière Brillante",
+      "EverythingElse": "Tout le reste"
     }
   },
   "Voluspa": {
