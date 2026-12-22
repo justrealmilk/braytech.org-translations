@@ -2062,7 +2062,6 @@
     },
     "Export": {
       "SaveSlide": "Save slide",
-      "SaveAll": "Save slides",
       "Video": "Make video",
       "Rendering": "Drawing slides, {{done}} of {{total}}…",
       "Recording": "Recording video, {{done}}%…",
@@ -2072,7 +2071,9 @@
       "VideoMaking": "Making your video",
       "VideoReady": "Your video",
       "VideoRecording": "Recording. Keep this open.",
-      "SaveVideo": "Save video"
+      "SaveVideo": "Save video",
+      "SaveCard": "Save image",
+      "Drawing": "Drawing your image…"
     },
     "Lead": {
       "Days": "Out of {{days}}",
