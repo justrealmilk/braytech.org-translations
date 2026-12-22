@@ -2051,7 +2051,7 @@
     },
     "Action": {
       "Play": "Play",
-      "Refresh": "Update with recent activity",
+      "Refresh": "Update",
       "Refreshing": "Updating…",
       "Recalculate": "Recalculate arsenal",
       "RecalculateDescription": "Read this year's post-game reports again, in this browser",
