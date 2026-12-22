@@ -1931,15 +1931,18 @@
       "Kicker": "Your weapon of choice",
       "Precision": "precision kills",
       "Super": "super kills",
-      "Exotic": "favourite exotic"
+      "Exotic": "favourite exotic",
+      "Lede": "{{precision}} precision kills, and {{supers}} with your super."
     },
     "Fireteam": {
       "Title": "Fireteam",
       "Kicker": "Your fireteam",
       "Lone": "Lone wolf",
       "LoneDescription": "No regular fireteam this year. You and your Ghost against the Darkness.",
-      "Together": "{{hours}} hours together, {{activities}} activities",
-      "Unknown": "A Guardian"
+      "Unknown": "A Guardian",
+      "Together_one": "{{activities}} activity together",
+      "Together_other": "{{activities}} activities together",
+      "Others": "And with"
     },
     "Archetype": {
       "Title": "Archetype",
@@ -1988,10 +1991,11 @@
     "Bookends": {
       "Title": "First and last",
       "Kicker": "How it started",
-      "First": "Your first activity",
-      "Last": "Your last activity",
-      "Latest": "Your latest activity",
-      "Unknown": "Classified"
+      "First": "It began with",
+      "Latest": "And most recently",
+      "Unknown": "Classified",
+      "Later_one": "{{value}} day later",
+      "Later_other": "{{value}} days later"
     },
     "Finale": {
       "Title": "Your Wrapped",
@@ -2063,7 +2067,23 @@
       "Recording": "Recording video, {{done}}%…",
       "Error": "Couldn't save. Give it another go.",
       "Ready": "Ready to save",
-      "Save": "Save"
+      "Save": "Save",
+      "VideoMaking": "Making your video",
+      "VideoReady": "Your video",
+      "VideoRecording": "Recording. Keep this open.",
+      "SaveVideo": "Save video"
+    },
+    "Lead": {
+      "Days": "Out of {{days}}",
+      "Rhythm": "Your hours said",
+      "Activities": "You kept going back to",
+      "Split": "More than anything, you played",
+      "Endgame": "When it got serious",
+      "Dresstiny": "Your most-liked look",
+      "Crucible": "Against other Guardians",
+      "Classes": "You were mostly a",
+      "Fireteam": "You played most with",
+      "Community": "All of us, together"
     }
   }
 }
