@@ -2000,17 +2000,7 @@
       "Kills": "kills",
       "TopActivity": "top activity",
       "TopWeapon": "top weapon",
-      "Archetype": "archetype",
-      "Row": {
-        "Hours": "Hours",
-        "Days": "Days played",
-        "Activities": "Activities",
-        "Clears": "Raid & dungeon clears",
-        "Kills": "Kills",
-        "TopActivity": "Top activity",
-        "TopWeapon": "Top weapon",
-        "Archetype": "Archetype"
-      }
+      "Archetype": "archetype"
     },
     "State": {
       "Loading": "Compiling your {{year}}…",
