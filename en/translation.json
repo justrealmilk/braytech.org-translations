@@ -1814,15 +1814,16 @@
     },
     "Intro": {
       "Title": "Your year",
-      "Kicker": "{{name}} · {{year}}",
-      "Lede": "Spent in the system, across {{activities}} activities."
+      "Lede_one": "{{activities}} activity. Here's how it went.",
+      "Lede_other": "{{activities}} activities. Here's how it went."
     },
     "Calendar": {
       "Title": "Calendar",
       "Kicker": "You showed up",
-      "Streak": "Longest streak, {{start}} – {{end}}",
       "BusiestMonth": "Busiest month, {{hours}} hours",
-      "Lede": "Your longest streak was {{streak}}. {{month}} was your busiest month."
+      "Hours": "hours, {{month}} the busiest",
+      "Streak_one": "day, longest streak",
+      "Streak_other": "days in a row, your longest"
     },
     "Rhythm": {
       "Title": "When you play",
@@ -2083,7 +2084,8 @@
       "Crucible": "Against other Guardians",
       "Classes": "You were mostly a",
       "Fireteam": "You played most with",
-      "Community": "All of us, together"
+      "Community": "All of us, together",
+      "Intro": "{{year}} belonged to"
     }
   }
 }
