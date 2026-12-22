@@ -1865,6 +1865,7 @@
     "Mode": {
       "raid": "Raids",
       "dungeon": "Dungeons",
+      "racing": "Sparrow Racing",
       "crucible": "Crucible",
       "gambit": "Gambit",
       "nightfall": "Nightfalls",
@@ -1903,6 +1904,20 @@
       "KD": "kills per death",
       "Best": "most kills in a match, {{date}}",
       "Gambit": "Gambit wins"
+    },
+    "Racing": {
+      "Title": "Sparrow Racing",
+      "Fastest": "Your fastest finishes",
+      "Unfinished": "Did not finish",
+      "Races_one": "race",
+      "Races_other": "races",
+      "Podiums_one": "podium finish",
+      "Podiums_other": "podium finishes",
+      "Best": "best finish",
+      "Place_ordinal_one": "{{count}}st",
+      "Place_ordinal_two": "{{count}}nd",
+      "Place_ordinal_few": "{{count}}rd",
+      "Place_ordinal_other": "{{count}}th"
     },
     "Class": {
       "titan": "Titan",
@@ -2074,6 +2089,10 @@
       "Days": "Days played",
       "Activities": "Places",
       "RaidClears": "Raid clears",
+      "RaceWins_one": "Race win",
+      "RaceWins_other": "Race wins",
+      "Races_one": "Race",
+      "Races_other": "Races",
       "DungeonClears": "Dungeon clears",
       "Dresstiny": "Dresstiny",
       "CrucibleWins": "Crucible wins",
@@ -2105,6 +2124,7 @@
       "Endgame": "When it got serious",
       "Dresstiny": "Your most-liked look",
       "Crucible": "Against other Guardians",
+      "Racing": "On your fastest Sparrow",
       "Classes": "You were mostly a",
       "ClassesOnly": "You were always a",
       "Fireteam": "You played most with",
