@@ -1799,6 +1799,7 @@
       "Wins": "Crucible wins"
     },
     "Value": {
+      "Minutes": "{{value}} min",
       "Hours": "{{value}} h",
       "Days_one": "{{value}} day",
       "Days_other": "{{value}} days",
@@ -1907,6 +1908,25 @@
       "titan": "Titan",
       "hunter": "Hunter",
       "warlock": "Warlock"
+    },
+    "Events": {
+      "Title": "Events",
+      "Lede": "Every week of {{year}}, lit when you were there.",
+      "Activities_one": "activity in event playlists",
+      "Activities_other": "activities in event playlists",
+      "Weeks_one": "week with an event",
+      "Weeks_other": "weeks with an event"
+    },
+    "Event": {
+      "ironBanner": "Iron Banner",
+      "guardianGames": "Guardian Games",
+      "solstice": "Solstice",
+      "festivalOfTheLost": "Festival of the Lost",
+      "dawning": "The Dawning",
+      "crimsonDays": "Crimson Days",
+      "revelry": "The Revelry",
+      "armsWeek": "Arms Week",
+      "heavyMetal": "Heavy Metal"
     },
     "Classes": {
       "Title": "Classes",
@@ -2076,6 +2096,7 @@
       "Drawing": "Drawing your image…"
     },
     "Lead": {
+      "Events": "You showed up for",
       "Days": "Out of {{days}}",
       "Rhythm": "Your hours said",
       "Activities": "You kept going back to",
