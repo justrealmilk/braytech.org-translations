@@ -217,6 +217,7 @@
     },
     "SubscriptionFeature": "🦘 This is a subscription feature. Some features are made possible only with subscriber support. [Learn more](/settings/subscriptions)",
     "Error": {
+      "StateMismatch": "🦘 This sign-in wasn't started from this browser, so it was ignored. Select Login with Bungie.net to try again.",
       "NoAuth": {
         "Description": "Para usar essa funcionalidade, diga a Bungie que você aprova. Nenhuma informação pressoal é compartilhada fazendo isso—apenas um código de autenticação que permite interagir com mais endpoints da API.",
         "Name": "Autenticação necessária"
@@ -753,6 +754,7 @@
       "Action": "🦘 Become a Supporter"
     },
     "Polls": "🦘 Polls",
+    "PollsError": "🦘 Polls couldn't be loaded at this time.",
     "PollsChannel": "🦘 Join the conversation on [Discord](https://discord.bray.tech) and vote on how Braytech can improve.",
     "Updates": "Atualizações",
     "Blog": {
@@ -1039,6 +1041,7 @@
       },
       "Banned": {
         "Botting": "🦘 Player was observed employing mechanisms to avoid inactivity detection countermeasures (botting).",
+        "Chargeback": "🦘 Player reversed a payment to Braytech through a chargeback.",
         "Dickhead": "🦘 Dickhead.",
         "Hacking": "🦘 Player was observed using external tools to manipulate the rules of engagement (hacking).",
         "Teabagging": "🦘 Player was observed engaging in behaviours that are not conducive of a friendly environment."
@@ -1073,7 +1076,10 @@
     "SelectACharacter": "Selecionar o personagem",
     "ThirdPartyApps": "🦘 View this player's profile on one of our friend's apps.",
     "ContentOwned": "🦘 This players owns the following content on the platform which they last played.",
-    "BungieNet": "🦘 This profile is attached to a Bungie.net account."
+    "BungieNet": "🦘 This profile is attached to a Bungie.net account.",
+    "Leaderboards": "🦘 Braytech ranks every public profile it sees across five scores. Here's where this player stands; select a rank to jump to their spot on that leaderboard.",
+    "LeaderboardsProfile": "🦘 View full Leaderboards profile",
+    "LeaderboardsStanding": "🦘 Rank and top percentage among all {{number}} ranked players. Longer bars are higher ranks (log scale)."
   },
   "Progression": {
     "Points": "🦘 Points",
@@ -1287,12 +1293,30 @@
         "AnySale": "🦘 Any Sale",
         "AnyShader": "🦘 Any Shader",
         "Multiple": "🦘 Multiple",
-        "Uncollected": "🦘 Uncollected"
+        "Required": "🦘 Choose items from the wishlist, or Uncollected, to start receiving these.",
+        "Uncollected": "🦘 Uncollected",
+        "Wishlist": "🦘 Wishlist"
       },
       "Conditions": "🦘 Conditions",
       "Configure": "🦘 Configure Push Notifications",
       "Event": "🦘 Event",
       "Frequency": "🦘 Frequency",
+      "AddToHomeScreen": "🦘 On iPhone and iPad, Safari only offers push notifications to sites added to the Home Screen. Tap Share, then Add to Home Screen, and open Braytech from there.",
+      "Errors": {
+        "NoDeviceToken": "🦘 Your device hasn't provided a push notification token yet. Please try again in a moment.",
+        "NoPushManager": "🦘 Your browser doesn't support push notifications.",
+        "NotAllowed": "🦘 Your browser blocked the push notification subscription. Check your browser's site settings.",
+        "PushServiceUnavailable": "🦘 Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "History": {
+        "Empty": "🦘 Nothing has been delivered to this device in the last 30 days.",
+        "Name": "🦘 History"
+      },
+      "Health": {
+        "Failing": "🦘 Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
+        "LastDelivered": "🦘 Last delivered {{date}}",
+        "Repair": "🦘 Repair"
+      },
       "Incompatible": "Seu navegador ainda não suporta notificações push.",
       "NoServiceWorker": "🦘 A service worker hasn't been installed yet. Try reloading Braytech.",
       "PermissionDenied": "Seu navegador diz que você negou a permissão de notificações. Você precisará habilitá-la ou redefini-la manualmente antes que possamos continuar.",

@@ -217,6 +217,7 @@
     },
     "SubscriptionFeature": "Эта функция доступна по подписке. Некоторые функции доступны только при поддержке подписчиков. [Узнать больше](/settings/subscriptions)",
     "Error": {
+      "StateMismatch": "🦘 This sign-in wasn't started from this browser, so it was ignored. Select Login with Bungie.net to try again.",
       "NoAuth": {
         "Description": "Некоторый функционал сайта требует вашей активации, с целью защиты приватности.\n\nЧтобы использовать данный функционал, пожалуйста, подтвердите Bungie ваше согласие. Ваша личная информация не будет разглашена, мы получим только код аутентификации, который позволит нам взаимодействовать со всем API.",
         "Name": "Требуется авторизация"
@@ -753,6 +754,7 @@
       "Action": "Стать Спонсором"
     },
     "Polls": "Голосования",
+    "PollsError": "🦘 Polls couldn't be loaded at this time.",
     "PollsChannel": "Присоединяйтесь к обсуждению в [Discord](https://discord.bray.tech) и проголосуйте за то, как можно улучшить Braytech.",
     "Updates": "Обновления",
     "Blog": {
@@ -1039,6 +1041,7 @@
       },
       "Banned": {
         "Botting": "Игрок был замечен за использованием механизмов, позволяющих избежать контрмер обнаружения неактивности (боттинг).",
+        "Chargeback": "🦘 Player reversed a payment to Braytech through a chargeback.",
         "Dickhead": "Придурок.",
         "Hacking": "Игрок был замечен за использованием сторонних инструментов для воздействия на правила ведения боевых действий (взлом).",
         "Teabagging": "Игрок был замечен в поведении, не способствующим созданию дружественной обстановки."
@@ -1073,7 +1076,10 @@
     "SelectACharacter": "Выберите персонажа",
     "ThirdPartyApps": "Посмотрите профиль в приложении от нашых друзей.",
     "ContentOwned": "Этот игрок владеет этими контентами на платформе на который в последний раз играли.",
-    "BungieNet": "🦘 This profile is attached to a Bungie.net account."
+    "BungieNet": "🦘 This profile is attached to a Bungie.net account.",
+    "Leaderboards": "🦘 Braytech ranks every public profile it sees across five scores. Here's where this player stands; select a rank to jump to their spot on that leaderboard.",
+    "LeaderboardsProfile": "🦘 View full Leaderboards profile",
+    "LeaderboardsStanding": "🦘 Rank and top percentage among all {{number}} ranked players. Longer bars are higher ranks (log scale)."
   },
   "Progression": {
     "Points": "Очки",
@@ -1287,12 +1293,30 @@
         "AnySale": "Любой Предмет",
         "AnyShader": "Любой Шейдер",
         "Multiple": "Несколько",
-        "Uncollected": "Несобранные"
+        "Required": "🦘 Choose items from the wishlist, or Uncollected, to start receiving these.",
+        "Uncollected": "Несобранные",
+        "Wishlist": "🦘 Wishlist"
       },
       "Conditions": "Условия",
       "Configure": "Конфигурация Push-уведомлений",
       "Event": "Событие",
       "Frequency": "Частота",
+      "AddToHomeScreen": "🦘 On iPhone and iPad, Safari only offers push notifications to sites added to the Home Screen. Tap Share, then Add to Home Screen, and open Braytech from there.",
+      "Errors": {
+        "NoDeviceToken": "🦘 Your device hasn't provided a push notification token yet. Please try again in a moment.",
+        "NoPushManager": "🦘 Your browser doesn't support push notifications.",
+        "NotAllowed": "🦘 Your browser blocked the push notification subscription. Check your browser's site settings.",
+        "PushServiceUnavailable": "🦘 Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "History": {
+        "Empty": "🦘 Nothing has been delivered to this device in the last 30 days.",
+        "Name": "🦘 History"
+      },
+      "Health": {
+        "Failing": "🦘 Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
+        "LastDelivered": "🦘 Last delivered {{date}}",
+        "Repair": "🦘 Repair"
+      },
       "Incompatible": "Ваш браузер пока не поддерживает push-уведомления.",
       "NoServiceWorker": "Веб служба пока не установлена. Попробуйте перезагрузить Braytech.",
       "PermissionDenied": "Ваш браузер сообщает что вы запретили присылать вам уведомления. Вам нужно вручную включить или сбросить настройку уведомлений, прежде чем мы сможем продолжить.",

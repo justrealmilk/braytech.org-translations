@@ -213,6 +213,7 @@
     "Dresstiny": "Bungie.net으로 인증하여 Dresstiny 코디를 생성하고 관리하세요!",
     "SubscriptionFeature": "구독 기능입니다. 일부 기능은 구독자 지원으로만 제공됩니다. [자세히 알아보기](/settings/subscriptions)",
     "Error": {
+      "StateMismatch": "🦘 This sign-in wasn't started from this browser, so it was ignored. Select Login with Bungie.net to try again.",
       "NoAuth": {
         "Description": "일반적으로, 개인정보를 보호하기 위해 Braytech의 몇몇 기능을 사용하려면 사용자의 허가가 필요합니다.\n\n이 기능을 사용하려면 Bungie에게 승인한다고 알려주세요. 개인 정보는 공유되지 않으며 더 많은 API 끝부분을 사용할 수 있도록 해주는 인증 코드만 공유됩니다.",
         "Name": "인증이 필요합니다"
@@ -749,6 +750,7 @@
       "Action": "후원자 되기"
     },
     "Polls": "투표",
+    "PollsError": "🦘 Polls couldn't be loaded at this time.",
     "PollsChannel": "[Discord](https://discord.bray.tech)에서 대화에 참여하고 Braytech 개선 방법에 투표하세요.",
     "Updates": "업데이트 내역",
     "Blog": {
@@ -1035,6 +1037,7 @@
       },
       "Banned": {
         "Botting": "플레이어가 비활성 감지를 우회하는 자동 도구(봇)를 사용했네요.",
+        "Chargeback": "🦘 Player reversed a payment to Braytech through a chargeback.",
         "Dickhead": "정말 못된 친구일세.",
         "Hacking": "플레이어가 게임 규칙을 조작하는 외부 도구(핵)를 사용했네요.",
         "Teabagging": "플레이어가 친화적인 환경을 해치는 행동을 했네요."
@@ -1069,7 +1072,10 @@
     "SelectACharacter": "캐릭터 선택",
     "ThirdPartyApps": "파트너 앱에서 이 플레이어의 프로필을 확인하세요.",
     "ContentOwned": "이 플레이어는 마지막으로 플레이한 플랫폼에서 다음 콘텐츠를 소유하고 있습니다.",
-    "BungieNet": "🦘 This profile is attached to a Bungie.net account."
+    "BungieNet": "🦘 This profile is attached to a Bungie.net account.",
+    "Leaderboards": "🦘 Braytech ranks every public profile it sees across five scores. Here's where this player stands; select a rank to jump to their spot on that leaderboard.",
+    "LeaderboardsProfile": "🦘 View full Leaderboards profile",
+    "LeaderboardsStanding": "🦘 Rank and top percentage among all {{number}} ranked players. Longer bars are higher ranks (log scale)."
   },
   "Progression": {
     "Points": "포인트",
@@ -1283,12 +1289,30 @@
         "AnySale": "모든 판매",
         "AnyShader": "모든 안료",
         "Multiple": "여러 개",
-        "Uncollected": "미수집"
+        "Required": "🦘 Choose items from the wishlist, or Uncollected, to start receiving these.",
+        "Uncollected": "미수집",
+        "Wishlist": "🦘 Wishlist"
       },
       "Conditions": "조건",
       "Configure": "푸시 알림 설정",
       "Event": "이벤트",
       "Frequency": "빈도",
+      "AddToHomeScreen": "🦘 On iPhone and iPad, Safari only offers push notifications to sites added to the Home Screen. Tap Share, then Add to Home Screen, and open Braytech from there.",
+      "Errors": {
+        "NoDeviceToken": "🦘 Your device hasn't provided a push notification token yet. Please try again in a moment.",
+        "NoPushManager": "🦘 Your browser doesn't support push notifications.",
+        "NotAllowed": "🦘 Your browser blocked the push notification subscription. Check your browser's site settings.",
+        "PushServiceUnavailable": "🦘 Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "History": {
+        "Empty": "🦘 Nothing has been delivered to this device in the last 30 days.",
+        "Name": "🦘 History"
+      },
+      "Health": {
+        "Failing": "🦘 Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
+        "LastDelivered": "🦘 Last delivered {{date}}",
+        "Repair": "🦘 Repair"
+      },
       "Incompatible": "아직 이 브라우저는 푸시 알림을 지원하지 않습니다.",
       "NoServiceWorker": "서비스 워커가 아직 설치되지 않았습니다. Braytech을 다시 로드해보세요.",
       "PermissionDenied": "푸시 알림 권한을 거부했습니다. 계속하려면 브라우저와 기기 설정에서 수동으로 활성화하거나 재설정해야 합니다.",

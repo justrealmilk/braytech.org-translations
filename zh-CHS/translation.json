@@ -217,6 +217,7 @@
     },
     "SubscriptionFeature": "这是一个订阅功能。某些功能只有在用户订阅后才可使用。 [了解更多](/settings/subscriptions)",
     "Error": {
+      "StateMismatch": "🦘 This sign-in wasn't started from this browser, so it was ignored. Select Login with Bungie.net to try again.",
       "NoAuth": {
         "Description": "请向 Bungie 授权以使用该功能。你的个人信息不会向我们分享，我们仅获取你的授权码以便与更多 API 接口交互。",
         "Name": "需要授权"
@@ -753,6 +754,7 @@
       "Action": "成为赞助者"
     },
     "Polls": "投票",
+    "PollsError": "🦘 Polls couldn't be loaded at this time.",
     "PollsChannel": "加入 [Discord](https://discord.bray.tech) ，讨论并投票决定 Braytech 如何改进",
     "Updates": "最近更新",
     "Blog": {
@@ -1039,6 +1041,7 @@
       },
       "Banned": {
         "Botting": "侦测到玩家部署了避免被闲置检测的措施(机器人程序)",
+        "Chargeback": "🦘 Player reversed a payment to Braytech through a chargeback.",
         "Dickhead": "傻逼",
         "Hacking": "侦测到玩家使用了外部工具或程序来操控对局(外挂)",
         "Teabagging": "侦测到玩家有不利于友好游戏环境的行为"
@@ -1073,7 +1076,10 @@
     "SelectACharacter": "选择一个角色",
     "ThirdPartyApps": "从其中一个其他朋友开发的应用程序中查看此玩家的资料。",
     "ContentOwned": "此玩家在最近游玩的平台上拥有如下内容。",
-    "BungieNet": "该档案已关联到 Bungie.net 账户。"
+    "BungieNet": "该档案已关联到 Bungie.net 账户。",
+    "Leaderboards": "🦘 Braytech ranks every public profile it sees across five scores. Here's where this player stands; select a rank to jump to their spot on that leaderboard.",
+    "LeaderboardsProfile": "🦘 View full Leaderboards profile",
+    "LeaderboardsStanding": "🦘 Rank and top percentage among all {{number}} ranked players. Longer bars are higher ranks (log scale)."
   },
   "Progression": {
     "Points": "点数",
@@ -1287,12 +1293,30 @@
         "AnySale": "所有售卖物品",
         "AnyShader": "所有着色器",
         "Multiple": "多个",
-        "Uncollected": "未收集"
+        "Required": "🦘 Choose items from the wishlist, or Uncollected, to start receiving these.",
+        "Uncollected": "未收集",
+        "Wishlist": "🦘 Wishlist"
       },
       "Conditions": "条件",
       "Configure": "配置推送通知",
       "Event": "事件",
       "Frequency": "频率",
+      "AddToHomeScreen": "🦘 On iPhone and iPad, Safari only offers push notifications to sites added to the Home Screen. Tap Share, then Add to Home Screen, and open Braytech from there.",
+      "Errors": {
+        "NoDeviceToken": "🦘 Your device hasn't provided a push notification token yet. Please try again in a moment.",
+        "NoPushManager": "🦘 Your browser doesn't support push notifications.",
+        "NotAllowed": "🦘 Your browser blocked the push notification subscription. Check your browser's site settings.",
+        "PushServiceUnavailable": "🦘 Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "History": {
+        "Empty": "🦘 Nothing has been delivered to this device in the last 30 days.",
+        "Name": "🦘 History"
+      },
+      "Health": {
+        "Failing": "🦘 Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
+        "LastDelivered": "🦘 Last delivered {{date}}",
+        "Repair": "🦘 Repair"
+      },
       "Incompatible": "您的浏览器尚未支持推送通知。",
       "NoServiceWorker": "Service Worker 未被安装。请尝试重载 Braytech。",
       "PermissionDenied": "您的浏览器报告您拒绝了发送通知的权限。在继续之前您将需要手动启用或重置这些权限。",

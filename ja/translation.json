@@ -217,6 +217,7 @@
     },
     "SubscriptionFeature": "これはサブスクリプション契約ユーザー向け機能です。いくつかの機能は、支援者のみが利用可能です。[詳細はこちら](/settings/subscriptions)",
     "Error": {
+      "StateMismatch": "🦘 This sign-in wasn't started from this browser, so it was ignored. Select Login with Bungie.net to try again.",
       "NoAuth": {
         "Description": "ユーザーのプライバシーを保護する目的から、Braytechの一部のサービスではユーザーの許可を必要とする設計になっています。\n\nこれらのサービスを使用するには、Bungie経由でアクセスを承認してください。この承認でAPIエンドポイントと認証コードのみがサービスに利用され、個人情報が他者へ共有されることはありません。",
         "Name": "認証が必要です"
@@ -753,6 +754,7 @@
       "Action": "支援する"
     },
     "Polls": "アンケート",
+    "PollsError": "🦘 Polls couldn't be loaded at this time.",
     "PollsChannel": "投票や[Discord](https://discord.bray.tech)サーバーに参加してBraytechの改善にご協力ください。",
     "Updates": "アップデート情報",
     "Blog": {
@@ -1039,6 +1041,7 @@
       },
       "Banned": {
         "Botting": "非アクティブ検知対策（自動操作Bot）を使用していることが確認されました。",
+        "Chargeback": "🦘 Player reversed a payment to Braytech through a chargeback.",
         "Dickhead": "あなたに対し、とても失望しました",
         "Hacking": "外部ツールを使ってゲーム内ルールを改竄しているのが確認されました（ハッキング）",
         "Teabagging": "他プレイヤーに対し、友好関係を妨害する行動をとっているのが観察されました。"
@@ -1073,7 +1076,10 @@
     "SelectACharacter": "キャラクターを選択する",
     "ThirdPartyApps": "このプレイヤーのプロフィールを、提携している外部アプリで表示します。",
     "ContentOwned": "このプレイヤーは、最後にプレイしたプラットフォーム上で以下のコンテンツを所持しています。",
-    "BungieNet": "このプロファイルはBungie.netアカウントに紐付けられています。"
+    "BungieNet": "このプロファイルはBungie.netアカウントに紐付けられています。",
+    "Leaderboards": "🦘 Braytech ranks every public profile it sees across five scores. Here's where this player stands; select a rank to jump to their spot on that leaderboard.",
+    "LeaderboardsProfile": "🦘 View full Leaderboards profile",
+    "LeaderboardsStanding": "🦘 Rank and top percentage among all {{number}} ranked players. Longer bars are higher ranks (log scale)."
   },
   "Progression": {
     "Points": "ポイント",
@@ -1287,12 +1293,30 @@
         "AnySale": "すべてのセール",
         "AnyShader": "すべてのシェーダー",
         "Multiple": "複数",
-        "Uncollected": "未入手"
+        "Required": "🦘 Choose items from the wishlist, or Uncollected, to start receiving these.",
+        "Uncollected": "未入手",
+        "Wishlist": "🦘 Wishlist"
       },
       "Conditions": "条件",
       "Configure": "プッシュ通知を設定する",
       "Event": "イベント",
       "Frequency": "頻度",
+      "AddToHomeScreen": "🦘 On iPhone and iPad, Safari only offers push notifications to sites added to the Home Screen. Tap Share, then Add to Home Screen, and open Braytech from there.",
+      "Errors": {
+        "NoDeviceToken": "🦘 Your device hasn't provided a push notification token yet. Please try again in a moment.",
+        "NoPushManager": "🦘 Your browser doesn't support push notifications.",
+        "NotAllowed": "🦘 Your browser blocked the push notification subscription. Check your browser's site settings.",
+        "PushServiceUnavailable": "🦘 Your browser couldn't reach its push service. Some browsers (e.g. Brave) need Google services for push messaging enabled in their settings."
+      },
+      "History": {
+        "Empty": "🦘 Nothing has been delivered to this device in the last 30 days.",
+        "Name": "🦘 History"
+      },
+      "Health": {
+        "Failing": "🦘 Notifications to this device are failing: {{reason}}. Repair to request a fresh subscription.",
+        "LastDelivered": "🦘 Last delivered {{date}}",
+        "Repair": "🦘 Repair"
+      },
       "Incompatible": "このブラウザではプッシュ通知が利用できません",
       "NoServiceWorker": "サービスワーカーがインストールされていません。Braytechのページをリロードしてみてください。",
       "PermissionDenied": "お使いのブラウザは、通知機能を無効にしています。続行するには、手動で通知を有効にするか、ブラウザの設定をリセットする必要があります。",
