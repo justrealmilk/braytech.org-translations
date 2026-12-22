@@ -1931,7 +1931,8 @@
     "Classes": {
       "Title": "Classes",
       "Kicker": "Your main",
-      "Lede": "{{share}} of your year on one Guardian."
+      "Lede": "{{share}} of your year on one Guardian.",
+      "LedeOnly": "One Guardian, all year."
     },
     "Reports": {
       "History": "Finding your activities…",
@@ -2105,6 +2106,7 @@
       "Dresstiny": "Your most-liked look",
       "Crucible": "Against other Guardians",
       "Classes": "You were mostly a",
+      "ClassesOnly": "You were always a",
       "Fireteam": "You played most with",
       "Community": "All of us, together",
       "Intro": "{{year}} Guardian of the year"
