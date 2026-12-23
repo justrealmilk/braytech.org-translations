@@ -2027,6 +2027,18 @@
         "Description": "A little of everything. The system needed a Guardian for every job."
       }
     },
+    "Additions": {
+      "Title": "New this year",
+      "Lede": "Your rarest: {{name}}, owned by {{share}} of Guardians.",
+      "Triumphs_one": "new Triumph completed",
+      "Triumphs_other": "new Triumphs completed",
+      "RarestTriumph": "of Guardians have {{name}}, your rarest"
+    },
+    "Seals": {
+      "Title": "Seals",
+      "Lede_one": "And how many Guardians share it.",
+      "Lede_other": "And how many Guardians share each one."
+    },
     "Community": {
       "Title": "Braytech's year",
       "Kicker": "Together, Braytech Guardians played",
@@ -2111,6 +2123,10 @@
       "CrucibleWins": "Crucible wins",
       "Braytech": "Braytech",
       "Bookends": "First and last",
+      "Collectibles_one": "Collectible",
+      "Collectibles_other": "Collectibles",
+      "Seals_one": "Seal",
+      "Seals_other": "Seals",
       "Wrapped": "Wrapped"
     },
     "Export": {
@@ -2143,6 +2159,8 @@
       "ClassesOnly": "You were always a",
       "Fireteam": "You played most with",
       "Community": "All of us, together",
+      "Additions": "New in {{year}}, and now yours",
+      "Seals": "This year you finished",
       "Intro": "{{year}} Guardian of the year"
     }
   }
