@@ -1792,7 +1792,7 @@
   "Wrapped": {
     "Name": "Wrapped",
     "ShareTitle": "My Destiny Wrapped {{year}}",
-    "Through": "Through {{date}}",
+    "Updated": "Updated {{date}}",
     "Unit": {
       "Hours": "hours",
       "Days": "days played",
