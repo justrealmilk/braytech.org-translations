@@ -2069,6 +2069,16 @@
       "Loading": "Compiling your {{year}}…",
       "Waiting": "Waiting on reports",
       "Paused": "Paused",
+      "Hidden": {
+        "Name": "This activity history is hidden",
+        "SignIn": "That's why this Wrapped wasn't made ahead of time. If it's yours, sign in and it'll be made while you wait.",
+        "Other": "Only the Guardian it belongs to can make this Wrapped, by signing in to Braytech and opening this page.",
+        "Visibility": "Once it's made, anyone with the link can see it. Your activity history stays hidden.",
+        "Making": {
+          "Name": "Making your {{year}} Wrapped",
+          "Description": "Your activity history is hidden, so this couldn't be made ahead of time. It's being read now with your sign-in, which can take up to a minute. Keep this page open."
+        }
+      },
       "Private": {
         "Name": "Activity history is private",
         "Description": "Wrapped is built from your activity history. Turn on \"Show my Destiny game activity feed on Bungie.net\" in your Bungie.net privacy settings, then try again."
@@ -2094,13 +2104,13 @@
       "Recalculate": "Recalculate Arsenal",
       "RecalculateDescription": "Read this year's post-game reports again, in this browser",
       "RecalculateDescriptionOwner": "Read this year's post-game reports again and save the result to your profile",
-      "Summary": "Skip to Summary"
+      "Summary": "All Slides"
     },
     "Hints": {
       "Navigate": "Previous, next",
       "SpaceKey": "Space",
       "Pause": "Pause",
-      "Summary": "Summary"
+      "Summary": "All slides"
     },
     "Banner": {
       "Title": "Your {{year}} Wrapped is ready",
