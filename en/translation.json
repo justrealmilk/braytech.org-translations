@@ -1906,14 +1906,8 @@
       "Gambit": "Gambit wins"
     },
     "Gambit": {
-      "motesDenied_one": "Mote denied",
-      "motesDenied_other": "Motes denied",
-      "invasionKills_one": "Guardian killed invading",
-      "invasionKills_other": "Guardians killed invading",
-      "invaderDeaths_one": "Death to an invader",
-      "invaderDeaths_other": "Deaths to invaders",
-      "Wins_one": "wins, from {{matches}} match",
-      "Wins_other": "wins, from {{matches}} matches",
+      "InvasionKills_one": "Guardian killed invading",
+      "InvasionKills_other": "Guardians killed invading",
       "MotesLost_one": "mote lost",
       "MotesLost_other": "motes lost"
     },
