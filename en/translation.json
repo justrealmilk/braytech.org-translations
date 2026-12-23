@@ -1908,6 +1908,10 @@
     "Gambit": {
       "InvasionKills_one": "Guardian killed invading",
       "InvasionKills_other": "Guardians killed invading",
+      "InvaderDeaths_one": "death to an invader",
+      "InvaderDeaths_other": "deaths to invaders",
+      "MotesDenied_one": "mote denied",
+      "MotesDenied_other": "motes denied",
       "MotesLost_one": "mote lost",
       "MotesLost_other": "motes lost"
     },
@@ -2074,6 +2078,7 @@
       "Play": "Play",
       "Refresh": "Update",
       "Refreshing": "Updating…",
+      "Refreshed": "Updated",
       "Recalculate": "Recalculate Arsenal",
       "RecalculateDescription": "Read this year's post-game reports again, in this browser",
       "RecalculateDescriptionOwner": "Read this year's post-game reports again and save the result to your profile",
