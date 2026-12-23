@@ -1905,6 +1905,18 @@
       "Best": "most kills in a match, {{date}}",
       "Gambit": "Gambit wins"
     },
+    "Gambit": {
+      "motesDenied_one": "Mote denied",
+      "motesDenied_other": "Motes denied",
+      "invasionKills_one": "Guardian killed invading",
+      "invasionKills_other": "Guardians killed invading",
+      "invaderDeaths_one": "Death to an invader",
+      "invaderDeaths_other": "Deaths to invaders",
+      "Wins_one": "wins, from {{matches}} match",
+      "Wins_other": "wins, from {{matches}} matches",
+      "MotesLost_one": "mote lost",
+      "MotesLost_other": "motes lost"
+    },
     "Racing": {
       "Title": "Sparrow Racing",
       "Fastest": "Your fastest finishes",
@@ -2068,10 +2080,10 @@
       "Play": "Play",
       "Refresh": "Update",
       "Refreshing": "Updating…",
-      "Recalculate": "Recalculate arsenal",
+      "Recalculate": "Recalculate Arsenal",
       "RecalculateDescription": "Read this year's post-game reports again, in this browser",
       "RecalculateDescriptionOwner": "Read this year's post-game reports again and save the result to your profile",
-      "Summary": "Skip to summary"
+      "Summary": "Skip to Summary"
     },
     "Hints": {
       "Navigate": "Previous, next",
@@ -2093,6 +2105,8 @@
       "RaceWins_other": "Race wins",
       "Races_one": "Race",
       "Races_other": "Races",
+      "Motes_one": "Mote banked",
+      "Motes_other": "Motes banked",
       "DungeonClears": "Dungeon clears",
       "Dresstiny": "Dresstiny",
       "CrucibleWins": "Crucible wins",
@@ -2101,8 +2115,8 @@
       "Wrapped": "Wrapped"
     },
     "Export": {
-      "SaveSlide": "Save slide",
-      "Video": "Make video",
+      "SaveSlide": "Save Slide",
+      "Video": "Gen Video",
       "Rendering": "Drawing slides, {{done}} of {{total}}…",
       "Recording": "Recording video, {{done}}%…",
       "Error": "Couldn't save. Give it another go.",
@@ -2111,8 +2125,8 @@
       "VideoMaking": "Making your video",
       "VideoReady": "Your video",
       "VideoRecording": "Recording. Keep this open.",
-      "SaveVideo": "Save video",
-      "SaveCard": "Save image",
+      "SaveVideo": "Save Video",
+      "SaveCard": "Save Image",
       "Drawing": "Drawing your image…"
     },
     "Lead": {
@@ -2125,6 +2139,7 @@
       "Dresstiny": "Your most-liked look",
       "Crucible": "Against other Guardians",
       "Racing": "On your fastest Sparrow",
+      "Gambit": "Transmat firing",
       "Classes": "You were mostly a",
       "ClassesOnly": "You were always a",
       "Fireteam": "You played most with",
