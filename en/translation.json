@@ -1791,6 +1791,7 @@
   },
   "Wrapped": {
     "Name": "Wrapped",
+    "Description": "Your year in Destiny, one slide at a time.",
     "ShareTitle": "My Destiny Wrapped {{year}}",
     "Updated": "Updated {{date}}",
     "Unit": {
@@ -2112,7 +2113,7 @@
     "Banner": {
       "Title": "Your {{year}} Wrapped is ready",
       "Description": "Hours played, top activities, raid clears, your arsenal and fireteam, and how you compare with other Braytech Guardians.",
-      "Action": "Open Wrapped"
+      "Action": "Unwrap"
     },
     "Display": {
       "Hours": "Hours",

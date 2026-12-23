@@ -1788,5 +1788,388 @@
     "Waypoints": {
       "NoWaypoints": "Voluspa가 적절한 웨이포인트를 찾을 수 없습니다. 나중에 다시 확인해주세요."
     }
+  },
+  "Wrapped": {
+    "Name": "🦘 Wrapped",
+    "Description": "🦘 Your year in Destiny, one slide at a time.",
+    "ShareTitle": "🦘 My Destiny Wrapped {{year}}",
+    "Updated": "🦘 Updated {{date}}",
+    "Unit": {
+      "Hours": "🦘 hours",
+      "Days": "🦘 days played",
+      "Wins": "🦘 Crucible wins"
+    },
+    "Value": {
+      "Minutes": "🦘 {{value}} min",
+      "Hours": "🦘 {{value}} h",
+      "Days_one": "🦘 {{value}} day",
+      "Days_other": "🦘 {{value}} days",
+      "Clears_one": "🦘 {{value}} clear",
+      "Clears_other": "🦘 {{value}} clears",
+      "Likes_one": "🦘 {{value}} like",
+      "Likes_other": "🦘 {{value}} likes",
+      "Kills": "🦘 {{value}} kills"
+    },
+    "Standing": {
+      "Top": "🦘 Top {{value}}% of Braytech Guardians",
+      "More": "🦘 More than {{value}}% of Braytech Guardians"
+    },
+    "Intro": {
+      "Title": "🦘 Your year",
+      "Lede_one": "🦘 {{activities}} activity. Here's how it went.",
+      "Lede_other": "🦘 {{activities}} activities. Here's how it went."
+    },
+    "Calendar": {
+      "Title": "🦘 Calendar",
+      "Kicker": "🦘 You showed up",
+      "BusiestMonth": "🦘 Busiest month, {{hours}} hours",
+      "Hours": "🦘 hours, {{month}} the busiest",
+      "Streak_one": "🦘 day, longest streak",
+      "Streak_other": "🦘 days in a row, your longest"
+    },
+    "Rhythm": {
+      "Title": "🦘 When you play",
+      "Kicker": "🦘 When you play",
+      "TimeZone": "🦘 Shown in your time zone.",
+      "night": {
+        "Name": "🦘 Night owl",
+        "Description": "🦘 The Last City sleeps. You don't. Most of your time went in after 10 pm."
+      },
+      "morning": {
+        "Name": "🦘 Early riser",
+        "Description": "🦘 First light, first drop. You did your best work before noon."
+      },
+      "weekend": {
+        "Name": "🦘 Weekend warrior",
+        "Description": "🦘 Saturdays and Sundays belonged to the Vanguard."
+      },
+      "evening": {
+        "Name": "🦘 Prime time",
+        "Description": "🦘 Dinner, then Destiny. Evenings were your hours."
+      },
+      "steady": {
+        "Name": "🦘 Always on call",
+        "Description": "🦘 Morning, noon or night, you answered whenever the Light called."
+      }
+    },
+    "Activities": {
+      "Title": "🦘 Top activities",
+      "Kicker": "🦘 Where your time went",
+      "Then": "🦘 Then came"
+    },
+    "Split": {
+      "Title": "🦘 The mix",
+      "Kicker": "🦘 How you split it",
+      "Session": "🦘 Longest session, {{date}}",
+      "Solo": "🦘 solo activities"
+    },
+    "Mode": {
+      "raid": "🦘 Raids",
+      "dungeon": "🦘 Dungeons",
+      "racing": "🦘 Sparrow Racing",
+      "crucible": "🦘 Crucible",
+      "gambit": "🦘 Gambit",
+      "nightfall": "🦘 Nightfalls",
+      "strike": "🦘 Strikes",
+      "lostSector": "🦘 Lost Sectors",
+      "story": "🦘 Story",
+      "patrol": "🦘 Patrol",
+      "pve": "🦘 Other PvE",
+      "other": "🦘 Other"
+    },
+    "Endgame": {
+      "Title": "🦘 Endgame",
+      "Kicker": "🦘 Endgame",
+      "Raids": "🦘 raid clears",
+      "Dungeons": "🦘 dungeon clears",
+      "Favourite": "🦘 Your favourite",
+      "Fastest": "🦘 fastest fresh {{time}}",
+      "FreshClears": "🦘 fresh clears"
+    },
+    "Dresstiny": {
+      "Title": "🦘 Dresstiny",
+      "Kicker": "🦘 Fashion is the true endgame",
+      "Fits_one": "🦘 fit shared",
+      "Fits_other": "🦘 fits shared",
+      "Received": "🦘 likes received",
+      "Given": "🦘 likes given",
+      "FitsLine_one": "🦘 {{value}} fit shared",
+      "FitsLine_other": "🦘 {{value}} fits shared",
+      "LikesLine_one": "🦘 {{value}} like",
+      "LikesLine_other": "🦘 {{value}} likes"
+    },
+    "Crucible": {
+      "Title": "🦘 Crucible",
+      "Kicker": "🦘 Lord Shaxx approves",
+      "Lede": "🦘 From {{matches}} matches, a {{rate}} win rate.",
+      "KD": "🦘 kills per death",
+      "Best": "🦘 most kills in a match, {{date}}",
+      "Gambit": "🦘 Gambit wins"
+    },
+    "Gambit": {
+      "InvasionKills_one": "🦘 Guardian killed invading",
+      "InvasionKills_other": "🦘 Guardians killed invading",
+      "InvaderDeaths_one": "🦘 death to an invader",
+      "InvaderDeaths_other": "🦘 deaths to invaders",
+      "MotesDenied_one": "🦘 mote denied",
+      "MotesDenied_other": "🦘 motes denied",
+      "MotesLost_one": "🦘 mote lost",
+      "MotesLost_other": "🦘 motes lost"
+    },
+    "Racing": {
+      "Title": "🦘 Sparrow Racing",
+      "Fastest": "🦘 Your fastest finishes",
+      "Unfinished": "🦘 Did not finish",
+      "Races_one": "🦘 race",
+      "Races_other": "🦘 races",
+      "Podiums_one": "🦘 podium finish",
+      "Podiums_other": "🦘 podium finishes",
+      "Best": "🦘 best finish",
+      "Place_ordinal_one": "🦘 {{count}}st",
+      "Place_ordinal_two": "🦘 {{count}}nd",
+      "Place_ordinal_few": "🦘 {{count}}rd",
+      "Place_ordinal_other": "🦘 {{count}}th"
+    },
+    "Class": {
+      "titan": "🦘 Titan",
+      "hunter": "🦘 Hunter",
+      "warlock": "🦘 Warlock"
+    },
+    "Events": {
+      "Title": "🦘 Events",
+      "Lede": "🦘 Every week of {{year}}, lit when you were there.",
+      "Activities_one": "🦘 activity in event playlists",
+      "Activities_other": "🦘 activities in event playlists",
+      "Weeks_one": "🦘 week with an event",
+      "Weeks_other": "🦘 weeks with an event"
+    },
+    "Event": {
+      "ironBanner": "🦘 Iron Banner",
+      "guardianGames": "🦘 Guardian Games",
+      "solstice": "🦘 Solstice",
+      "festivalOfTheLost": "🦘 Festival of the Lost",
+      "dawning": "🦘 The Dawning",
+      "crimsonDays": "🦘 Crimson Days",
+      "revelry": "🦘 The Revelry",
+      "armsWeek": "🦘 Arms Week",
+      "heavyMetal": "🦘 Heavy Metal"
+    },
+    "Classes": {
+      "Title": "🦘 Classes",
+      "Kicker": "🦘 Your main",
+      "Lede": "🦘 {{share}} of your year on one Guardian.",
+      "LedeOnly": "🦘 One Guardian, all year."
+    },
+    "Reports": {
+      "History": "🦘 Finding your activities…",
+      "Reading": "🦘 Reading your post-game reports…",
+      "Progress": "🦘 {{done}} of {{total}} reports",
+      "Error": "🦘 That didn't load",
+      "Unlock": "🦘 Unlock your arsenal and fireteam",
+      "UnlockDescription": "🦘 This chapter reads every post-game report from your year, right here in your browser.",
+      "UnlockDescriptionCompact": "🦘 This chapter reads every post-game report from your year, a few hundred downloads. Best on Wi-Fi.",
+      "UnlockAction": "🦘 Unlock",
+      "Stored_one": "🦘 Arsenal and fireteam from {{value}} report, saved to your profile.",
+      "Stored_other": "🦘 Arsenal and fireteam from {{value}} reports, saved to your profile.",
+      "Local_one": "🦘 Arsenal and fireteam from {{value}} report, worked out in this browser.",
+      "Local_other": "🦘 Arsenal and fireteam from {{value}} reports, worked out in this browser."
+    },
+    "Arsenal": {
+      "Title": "🦘 Arsenal",
+      "Kicker": "🦘 Your weapon of choice",
+      "Precision": "🦘 precision kills",
+      "Super": "🦘 super kills",
+      "Exotic": "🦘 favourite exotic",
+      "Lede": "🦘 {{precision}} precision kills, and {{supers}} with your super."
+    },
+    "Fireteam": {
+      "Title": "🦘 Fireteam",
+      "Kicker": "🦘 Your fireteam",
+      "Lone": "🦘 Lone wolf",
+      "LoneDescription": "🦘 No regular fireteam this year. You and your Ghost against the Darkness.",
+      "Unknown": "🦘 A Guardian",
+      "Together_one": "🦘 {{activities}} activity together",
+      "Together_other": "🦘 {{activities}} activities together",
+      "Others": "🦘 And with"
+    },
+    "Archetype": {
+      "Title": "🦘 Archetype",
+      "Kicker": "🦘 This year, you were",
+      "raider": {
+        "Name": "🦘 Raid Regular",
+        "Description": "🦘 Six Guardians, one goal, and you were always one of them."
+      },
+      "delver": {
+        "Name": "🦘 Dungeon Delver",
+        "Description": "🦘 Three's company. Dark corners and hard encounters were your home."
+      },
+      "duelist": {
+        "Name": "🦘 Crucible Lifer",
+        "Description": "🦘 Shaxx knows your name, and so does everyone you sent back to orbit."
+      },
+      "gambler": {
+        "Name": "🦘 Drifter's Favourite",
+        "Description": "🦘 Motes banked, blockers sent, invasions survived. Mostly."
+      },
+      "vanguard": {
+        "Name": "🦘 Vanguard Loyalist",
+        "Description": "🦘 Strikes and Nightfalls, again and again. Zavala sleeps easier."
+      },
+      "wanderer": {
+        "Name": "🦘 Patrol Wanderer",
+        "Description": "🦘 Public events, Lost Sectors and long walks across the system."
+      },
+      "storyteller": {
+        "Name": "🦘 Lore Keeper",
+        "Description": "🦘 You came for the story, and you saw it through."
+      },
+      "allrounder": {
+        "Name": "🦘 Jack of All Trades",
+        "Description": "🦘 A little of everything. The system needed a Guardian for every job."
+      }
+    },
+    "Additions": {
+      "Title": "🦘 New this year",
+      "Lede": "🦘 Your rarest: {{name}}, owned by {{share}} of Guardians.",
+      "Triumphs_one": "🦘 new Triumph completed",
+      "Triumphs_other": "🦘 new Triumphs completed",
+      "RarestTriumph": "🦘 of Guardians have {{name}}, your rarest"
+    },
+    "Seals": {
+      "Title": "🦘 Seals",
+      "Lede_one": "🦘 And how many Guardians share it.",
+      "Lede_other": "🦘 And how many Guardians share each one."
+    },
+    "Community": {
+      "Title": "🦘 Braytech's year",
+      "Kicker": "🦘 Together, Braytech Guardians played",
+      "Lede": "🦘 Hours played by {{members}} Guardians who used Braytech this year.",
+      "TopActivity": "🦘 most-played activity",
+      "TopRaid": "🦘 most-cleared raid, {{clears}} clears",
+      "Kills": "🦘 combatants defeated"
+    },
+    "Bookends": {
+      "Title": "🦘 First and last",
+      "Kicker": "🦘 How it started",
+      "First": "🦘 It began with",
+      "Latest": "🦘 And most recently",
+      "Unknown": "🦘 Classified",
+      "Later_one": "🦘 {{value}} day later",
+      "Later_other": "🦘 {{value}} days later"
+    },
+    "Finale": {
+      "Title": "🦘 Your Wrapped",
+      "Kicker": "🦘 Your {{year}}, Wrapped",
+      "Clears": "🦘 raid and dungeon clears",
+      "Kills": "🦘 kills",
+      "TopActivity": "🦘 top activity",
+      "TopWeapon": "🦘 top weapon",
+      "Archetype": "🦘 archetype"
+    },
+    "State": {
+      "Loading": "🦘 Compiling your {{year}}…",
+      "Waiting": "🦘 Waiting on reports",
+      "Paused": "🦘 Paused",
+      "Hidden": {
+        "Name": "🦘 This activity history is hidden",
+        "SignIn": "🦘 That's why this Wrapped wasn't made ahead of time. If it's yours, sign in and it'll be made while you wait.",
+        "Other": "🦘 Only the Guardian it belongs to can make this Wrapped, by signing in to Braytech and opening this page.",
+        "Visibility": "🦘 Once it's made, anyone with the link can see it. Your activity history stays hidden.",
+        "Making": {
+          "Name": "🦘 Making your {{year}} Wrapped",
+          "Description": "🦘 Your activity history is hidden, so this couldn't be made ahead of time. It's being read now with your sign-in, which can take up to a minute. Keep this page open."
+        }
+      },
+      "Private": {
+        "Name": "🦘 Activity history is private",
+        "Description": "🦘 Wrapped is built from your activity history. Turn on \"Show my Destiny game activity feed on Bungie.net\" in your Bungie.net privacy settings, then try again."
+      },
+      "Banned": {
+        "Name": "🦘 Not available",
+        "Description": "🦘 Wrapped isn't available for this profile."
+      },
+      "Maintenance": {
+        "Name": "🦘 Bungie is down for maintenance",
+        "Description": "🦘 The Bungie.net API is offline right now. Wrapped will be here when it's back."
+      },
+      "Error": {
+        "Name": "🦘 Wrapped didn't load",
+        "Description": "🦘 Something went wrong compiling this year. Give it another go in a moment."
+      }
+    },
+    "Action": {
+      "Play": "🦘 Play",
+      "Refresh": "🦘 Update",
+      "Refreshing": "🦘 Updating…",
+      "Refreshed": "🦘 Updated",
+      "Summary": "🦘 All Slides"
+    },
+    "Hints": {
+      "Navigate": "🦘 Previous, next",
+      "SpaceKey": "🦘 Space",
+      "Pause": "🦘 Pause",
+      "Summary": "🦘 All slides"
+    },
+    "Banner": {
+      "Title": "🦘 Your {{year}} Wrapped is ready",
+      "Description": "🦘 Hours played, top activities, raid clears, your arsenal and fireteam, and how you compare with other Braytech Guardians.",
+      "Action": "🦘 Unwrap"
+    },
+    "Display": {
+      "Hours": "🦘 Hours",
+      "Days": "🦘 Days played",
+      "Activities": "🦘 Places",
+      "RaidClears": "🦘 Raid clears",
+      "RaceWins_one": "🦘 Race win",
+      "RaceWins_other": "🦘 Race wins",
+      "Races_one": "🦘 Race",
+      "Races_other": "🦘 Races",
+      "Motes_one": "🦘 Mote banked",
+      "Motes_other": "🦘 Motes banked",
+      "DungeonClears": "🦘 Dungeon clears",
+      "Dresstiny": "🦘 Dresstiny",
+      "CrucibleWins": "🦘 Crucible wins",
+      "Braytech": "🦘 Braytech",
+      "Bookends": "🦘 First and last",
+      "Collectibles_one": "🦘 Collectible",
+      "Collectibles_other": "🦘 Collectibles",
+      "Seals_one": "🦘 Seal",
+      "Seals_other": "🦘 Seals",
+      "Wrapped": "🦘 Wrapped"
+    },
+    "Export": {
+      "SaveSlide": "🦘 Save Slide",
+      "Video": "🦘 Gen Video",
+      "Rendering": "🦘 Drawing slides, {{done}} of {{total}}…",
+      "Recording": "🦘 Recording video, {{done}}%…",
+      "Error": "🦘 Couldn't save. Give it another go.",
+      "Ready": "🦘 Ready to save",
+      "Save": "🦘 Save",
+      "VideoMaking": "🦘 Making your video",
+      "VideoReady": "🦘 Your video",
+      "VideoRecording": "🦘 Recording. Keep this open.",
+      "SaveVideo": "🦘 Save Video",
+      "SaveCard": "🦘 Save Image",
+      "Drawing": "🦘 Drawing your image…"
+    },
+    "Lead": {
+      "Events": "🦘 You showed up for",
+      "Days": "🦘 Out of {{days}}",
+      "Rhythm": "🦘 Your hours said",
+      "Activities": "🦘 You kept going back to",
+      "Split": "🦘 More than anything, you played",
+      "Endgame": "🦘 When it got serious",
+      "Dresstiny": "🦘 Your most-liked look",
+      "Crucible": "🦘 Against other Guardians",
+      "Racing": "🦘 On your fastest Sparrow",
+      "Gambit": "🦘 Transmat firing",
+      "Classes": "🦘 You were mostly a",
+      "ClassesOnly": "🦘 You were always a",
+      "Fireteam": "🦘 You played most with",
+      "Community": "🦘 All of us, together",
+      "Additions": "🦘 New in {{year}}, and now yours",
+      "Seals": "🦘 This year you finished",
+      "Intro": "🦘 {{year}} Guardian of the year"
+    }
   }
 }
