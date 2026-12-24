@@ -2169,7 +2169,24 @@
       "Community": "All of us, together",
       "Additions": "New in {{year}}, and now yours",
       "Seals": "This year you finished",
-      "Intro": "{{year}} Guardian of the year"
+      "Intro": "{{year}} Guardian of the year",
+      "Medals": "Decorated Guardian"
+    },
+    "Medals": {
+      "Title": "Medals",
+      "Share": "of Braytech Guardians wear this medal",
+      "Description": {
+        "medal-developer": "Creator of Braytech.",
+        "medal-submind": "Thank you for keeping Braytech running.",
+        "medal-seraph": "Thank you for keeping Braytech running.",
+        "medal-researcher": "Thank you for keeping Braytech running.",
+        "medal-bungie": "You make the game the rest of us play.",
+        "medal-for-you": "You're my little pookie, Guardian.",
+        "medal-api-dev": "You build with Bungie's API.",
+        "medal-beta": "You were there for the Destiny 2 Beta.",
+        "medal-translator": "You put Braytech into another language. Thank you.",
+        "medal-charitable": "You gave to a great cause through the Bungie Foundation."
+      }
     }
   }
 }
