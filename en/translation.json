@@ -1247,7 +1247,8 @@
       "Colloquial": {
         "Description": "Activate user-contributed slang in place of official texts.",
         "Name": "Use Colloquial Language"
-      }
+      },
+      "Contribute": "Braytech is translated with help from its users. If you'd like to contribute, visit the [translations repository](https://github.com/justrealmilk/braytech.org-translations) on GitHub."
     },
     "Maps": {
       "Checklists": {
