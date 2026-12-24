@@ -1967,6 +1967,7 @@
     "Reports": {
       "History": "🦘 Finding your activities…",
       "Reading": "🦘 Reading your post-game reports…",
+      "HistoryProgress": "🦘 {{done}} of {{total}} activities",
       "Progress": "🦘 {{done}} of {{total}} reports",
       "Error": "🦘 That didn't load",
       "Unlock": "🦘 Unlock your arsenal and fireteam",
