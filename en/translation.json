@@ -2037,6 +2037,11 @@
       "Triumphs_other": "new Triumphs completed",
       "RarestTriumph": "of Guardians have {{name}}, your rarest"
     },
+    "Ranks": {
+      "Title": "Leaderboards",
+      "Lede": "Ahead of {{share}} of {{ranked}} ranked Guardians.",
+      "LedeRanked": "Out of {{ranked}} ranked Guardians."
+    },
     "Seals": {
       "Title": "Seals",
       "Lede_one": "And how many Guardians share it.",
@@ -2171,6 +2176,7 @@
       "Community": "All of us, together",
       "Additions": "New in {{year}}, and now yours",
       "AdditionsExact": "This year you collected",
+      "Ranks": "Your best finish",
       "Seals": "This year you finished",
       "Intro": "{{year}} Guardian of the year",
       "Medals": "Decorated Guardian"
