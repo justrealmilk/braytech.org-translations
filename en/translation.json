@@ -2170,6 +2170,7 @@
       "Fireteam": "You played most with",
       "Community": "All of us, together",
       "Additions": "New in {{year}}, and now yours",
+      "AdditionsExact": "This year you collected",
       "Seals": "This year you finished",
       "Intro": "{{year}} Guardian of the year",
       "Medals": "Decorated Guardian"
